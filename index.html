@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon Memory Game</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-blur"></div>
+    
+    <main class="game-container">
+        <header>
+            <h1>NEON<br>MEMORY</h1>
+            <div class="score-board">
+                <div class="score">
+                    <span class="label">SCORE</span>
+                    <span id="current-score" class="value">0</span>
+                </div>
+                <div class="score">
+                    <span class="label">BEST</span>
+                    <span id="best-score" class="value">0</span>
+                </div>
+            </div>
+        </header>
+
+        <div class="board">
+            <div class="pad-row">
+                <div class="pad red" data-color="red" id="pad-red"></div>
+                <div class="pad blue" data-color="blue" id="pad-blue"></div>
+            </div>
+            <div class="pad-row">
+                <div class="pad yellow" data-color="yellow" id="pad-yellow"></div>
+                <div class="pad green" data-color="green" id="pad-green"></div>
+            </div>
+            
+            <!-- Controls overlay -->
+            <div id="controls-overlay" class="controls-overlay">
+                <h2 id="status-text">Ready?</h2>
+                <button id="start-btn" class="btn">START GAME</button>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
